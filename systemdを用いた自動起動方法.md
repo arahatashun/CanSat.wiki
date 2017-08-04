@@ -19,7 +19,7 @@ Restart=Always
 WantedBy=multi-user.target
 ```
 その後、シェルスクリプトとサービスに実行権限を与える以下のコマンドを打つ.
-```
+```shell
 sudo chmod 644 /etc/systemd/system/rover.service
 sudo chmod 0755 /home/pi/cansat/ground.sh
 ```
@@ -31,14 +31,14 @@ sudo systemctl enable rover.service
 そして
 ```shell
 systemctl list-unit-files --type=service
-```shell
+```
 で自分のサービスがenabledになっているかを確認.
 そうするとsudo reboot nowでrebootすると、再起動時にプログラムが自動で立ち上がる。
 
 ちなみに
 ```shell
 sudo systemctl status rover.service
-```shell
+```
 で現在のstatusが見られる.
 
 自動起動させた後止めるには,
