@@ -5,13 +5,12 @@
 
 2.本番で使う全てのコードをコンパイルする.
 
-```make flight.out```
-
-```make forward.out```
-
-```make ground_compass.out```
-
-```make goal.out```
+``shell
+make flight.out
+make forward.out
+make ground_compass.out
+make goal.out
+```
 
 3./home/pi/cansatにsequence.txtがないか確認する.
 
