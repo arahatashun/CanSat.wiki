@@ -5,7 +5,7 @@
 
 2.本番で使う全てのコードをコンパイルする.
 
-``shell
+```shell
 make flight.out
 make forward.out
 make ground_compass.out
