@@ -1,8 +1,9 @@
 
-1. GitHubのmasterから最新のコード　をraspberry piのlocalに持ってくる.
+1.GitHubのmasterから最新のコード　をraspberry piのlocalに持ってくる.
 
 ```git pull origin master```
-1. 本番で使う全てのコードをコンパイルする.
+
+2.本番で使う全てのコードをコンパイルする.
 
 ```make flight.out```
 
@@ -12,7 +13,17 @@
 
 ```make goal.out```
 
-1. /home/pi/cansatにsequence.txtがないか確認する.
+3./home/pi/cansatにsequence.txtがないか確認する.
 
+```test -f sequence.txt```
 
+もし存在すれば(返り値がTrueであれば)
+
+```sudo rm sequence.txt```
+
+4.raspiberry piの時計が更新されているか確認する.
+
+```date```
+
+5.
 
