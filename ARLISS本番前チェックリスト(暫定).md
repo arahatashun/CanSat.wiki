@@ -1,5 +1,5 @@
 
-1.GitHubのmasterから最新のコード　をraspberry piのlocalに持ってくる.
+1.GitHubのmasterから最新のコードをraspberry piのlocalに持ってくる.
 
 ```git pull origin master```
 
@@ -25,5 +25,19 @@
 
 ```date```
 
-5.
+5.自動起動設定の確認.
+
+```sudo systemctl status rover.service```
+
+で現在のstatusを確認.
+
+```systemctl list-unit-files --type=service```
+
+で今のserviceが有効か無効かを確認.
+
+もしdisableになっていたら
+
+```sudo systemctl enable rover.service```
+
+でenableにする.
 
