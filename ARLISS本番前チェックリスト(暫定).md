@@ -1,2 +1,2 @@
-1.
-'git pull origin master'
+- [ ] あ
+- [x] い
