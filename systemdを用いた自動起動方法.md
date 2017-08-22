@@ -43,7 +43,7 @@ sudo systemctl status rover.service
 
 自動起動させた後止めるには,
 ```shell
-sudo systemctl rover stop
+sudo systemctl stop rover
 ```
 とする.
 ただし,再起動後も動かないようにするには
