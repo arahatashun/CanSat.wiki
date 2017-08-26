@@ -1,1 +1,2 @@
-* [サイドバーを編集](https://github.com/arahatashun/cansat/wiki/_Sidebar/_edit)
+
+* [Edit Sidebar](https://github.com/arahatashun/cansat/wiki/_Sidebar/_edit)
