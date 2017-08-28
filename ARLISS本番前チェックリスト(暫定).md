@@ -3,7 +3,23 @@
 
 ```git pull origin master```
 
-2.本番で使うコードの確認.
+2.I2C系とGPSのチェック.
+
+```shell
+sudo i2cdetect 1
+```
+
+でI2C系の接続チェック.
+
+```shell
+cd test_progam
+make gps
+sudo ./gps.out
+```
+
+でgpsのチェック.
+
+3.本番で使うコードの確認.
 
 ```shell
 地磁気のオフセット
@@ -21,7 +37,7 @@ make ground_compass.out
 make goal.out
 ```
 
-3./home/pi/cansatにsequence.txtがないか確認する.
+4./home/pi/cansatにsequence.txtがないか確認する.
 
 ```test -f sequence.txt```
 
@@ -29,11 +45,11 @@ make goal.out
 
 ```sudo rm sequence.txt```
 
-4.raspiberry piの時計が更新されているか確認する.
+5.raspiberry piの時計が更新されているか確認する.
 
 ```date```
 
-5.自動起動設定の確認.
+6.自動起動設定の確認.
 
 ```sudo systemctl status rover.service```
 
