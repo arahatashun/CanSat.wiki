@@ -12,7 +12,7 @@ sudo i2cdetect 1
 でI2C系の接続チェック.
 
 ```shell
-cd test_progam
+cd test_program
 make gps
 sudo ./gps.out
 ```
