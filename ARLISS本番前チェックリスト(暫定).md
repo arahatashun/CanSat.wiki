@@ -54,6 +54,12 @@ make goal.out
 
 ```date```
 
+万が一wifiが繋がらずに,時計を無理やり変える必要がある場合(ないはず)
+```shell
+sudo date -s "02/08 14:11 2017"
+```
+で変えられるが,その後一切ntpサーバーなどの時計と同期してはいけないので最終手段.
+
 6.自動起動設定の確認.
 
 ```sudo systemctl status rover.service```
