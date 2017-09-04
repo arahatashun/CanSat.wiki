@@ -50,7 +50,7 @@ make goal.out
 
 ```sudo rm sequence.txt```
 
-5.raspiberry piの時計が更新されているか確認する.
+5.raspberry piの時計が更新されているか確認する.
 
 ```date```
 
