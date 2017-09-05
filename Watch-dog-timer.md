@@ -1,8 +1,9 @@
-# まずinstall
+# setup
+## まずinstall
 ```shell
 sudo apt-get install watchdog
 ```
-# watchdog.serviceの編集
+## watchdog.serviceの編集
 ```shell
 sudo nano  /lib/systemd/system/watchdog.service
 ```
@@ -10,12 +11,41 @@ sudo nano  /lib/systemd/system/watchdog.service
 ```shell
 WantedBy=multi-user.targe
 ```
-# 自動起動設定を行います。
+## 自動起動設定を行います。
 ```shell
 sudo update-rc.d watchdog enable
 ```
 
-# カーネルモジュールの読み込み
+## カーネルモジュールの読み込み
 ```shell
 sudo nano /etc/modules
 ```
+に
+```shell
+bcm2708_wdog
+```
+を追加
+
+## watchdog.conf の編集を行います。
+```shell
+sudo nano /etc/watchdog.conf
+```
+以下の部分のコメントを外し、保存後、ファイルを閉じます。
+```shell
+#watchdog-device = /dev/watchdog
+```
+
+## /etc/default/watchdog の編集を行います。
+```shell
+sudo nano /etc/default/watchdog 
+```
+watchdog_module="none"の「none」を「bcm2708_wdog」に変え、保存後、ファイルを閉じます
+
+# Test方法
+
+```shell
+sudo reboot now
+:(){ :|:& };:
+```
+# 参考サイト
+http://blog.officekoma.co.jp/2016/12/raspberry-pi-3.html
