@@ -43,6 +43,7 @@ watchdog_module="none"の「none」を「bcm2708_wdog」に変え、保存後、
 
 # Test方法
 rebootしてFork爆弾
+installしくじってtestした場合どうなるかはわかりません
 ```shell
 sudo reboot now
 :(){ :|:& };:
