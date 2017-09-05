@@ -42,7 +42,7 @@ sudo nano /etc/default/watchdog
 watchdog_module="none"の「none」を「bcm2708_wdog」に変え、保存後、ファイルを閉じます
 
 # Test方法
-
+rebootしてFork爆弾
 ```shell
 sudo reboot now
 :(){ :|:& };:
