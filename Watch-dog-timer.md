@@ -49,7 +49,9 @@ rebootしてFork爆弾
 installしくじってtestした場合どうなるかはわかりません
 ```shell
 sudo reboot now
+sudo systemctl -l status watchdog.service
 :(){ :|:& };:
 ```
 # 参考サイト
 http://blog.officekoma.co.jp/2016/12/raspberry-pi-3.html
+http://hoteruaucra.blog.fc2.com/blog-entry-19.html
