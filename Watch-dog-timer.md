@@ -34,6 +34,9 @@ sudo nano /etc/watchdog.conf
 ```shell
 #watchdog-device = /dev/watchdog
 ```
+(#max-load-1 = 24のコメントを外してmax-load-1 = 24とする。)
+詳しくは以下のリンク
+https://access.redhat.com/documentation/ja-JP/Red_Hat_Enterprise_Virtualization/3.4/html/User_Guide/Parameters_for_Watchdogs_in_watchdog.conf.html
 
 ## /etc/default/watchdog の編集を行います。
 ```shell
