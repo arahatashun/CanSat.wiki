@@ -31,7 +31,7 @@ flight.cのタイムアウト
 ゴール座標
 PIパラメーター
 偏角
-sealevel pressureの調整
+sealevel pressureの調整(sea level.outはGerlachの街で標高1204mで調整する)
 ```
 
 本番で使う全てのコードをコンパイルする.
@@ -76,4 +76,3 @@ sudo date -s "02/08 14:11 2017"
 ```sudo systemctl enable rover.service```
 
 でenableにする.
-
