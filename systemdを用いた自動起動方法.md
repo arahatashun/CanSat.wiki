@@ -1,17 +1,17 @@
-まず以下のコマンドでXXXXX.serviceという名前のファイルを作る.(/etcじゃなくても/libでも可能)
+まず以下のコマンドでrover.serviceという名前のファイルを作る.(/etcじゃなくても/libでも可能で,roverという名前は自由)
 ```shell
-sudo nano /etc/systemd/system/XXXXX.service
+sudo nano /etc/systemd/system/rover.service
 ```
 nanoで開いたら、以下のように記入する.
 
-今回は/home/pi/cansat/ground.shを実行したい時の例でrover.serviceをつくる.(XXXXX=rover)
+今回は/home/pi/cansat/end2end.shを実行したい時の例である.
 ```shell
 [Unit]
-Description = Rover Auto Start#プログラムの説明文
+Description = Rover Auto Start
 
 [Service]
 WorkingDirectory=/home/pi/cansat
-ExecStart=/home/pi/cansat/ground.sh
+ExecStart=/home/pi/cansat/end2end.sh
 Type=simple
 Restart=Always
 
@@ -21,7 +21,7 @@ WantedBy=multi-user.target
 その後、シェルスクリプトとサービスに実行権限を与える以下のコマンドを打つ.
 ```shell
 sudo chmod 644 /etc/systemd/system/rover.service
-sudo chmod 0755 /home/pi/cansat/ground.sh
+sudo chmod 0755 /home/pi/cansat/end2end.sh
 ```
 つぎにサービスのupdateなどをかねて次のコマンドを打つ.
 ```shell
