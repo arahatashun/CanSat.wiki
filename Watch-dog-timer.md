@@ -51,6 +51,7 @@ installしくじってtestした場合どうなるかはわかりません
 sudo reboot now
 sudo systemctl -l status watchdog.service
 :(){ :|:& };:
+cat /var/log/messages
 ```
 # 参考サイト
 http://blog.officekoma.co.jp/2016/12/raspberry-pi-3.html
