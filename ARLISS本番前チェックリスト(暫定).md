@@ -1,6 +1,6 @@
 0.朝Gerlachにて、Sealevel　pressureの調整を行う
 
-sea level.outはGerlachで標高1204mで調整する
+sea level.outはベースキャンプで標高1191mで調整する
 その後bme280.cのMEAN_SEA_LEVEL_PRESSUREを書き換える
 
 1.GitHubのmasterから最新のコードをraspberry piのlocalに持ってくる.
