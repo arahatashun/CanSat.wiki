@@ -1,4 +1,4 @@
-0. 朝Gerlachにて、Sealevel　pressureの調整を行う
+0.朝Gerlachにて、Sealevel　pressureの調整を行う
 
 sea level.outはGerlachで標高1204mで調整する
 その後bme280.cのMEAN_SEA_LEVEL_PRESSUREを書き換える
