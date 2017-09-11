@@ -1,3 +1,7 @@
+0. 朝Gerlachにて、Sealevel　pressureの調整を行う
+
+sea level.outはGerlachで標高1204mで調整する
+その後bme280.cのMEAN_SEA_LEVEL_PRESSUREを書き換える
 
 1.GitHubのmasterから最新のコードをraspberry piのlocalに持ってくる.
 
@@ -23,6 +27,14 @@ sudo ./gps.out
 
 でgpsのチェック.
 
+```shell
+cd test_program
+make bme280
+sudo ./bme280.out
+```
+
+で気圧センサーのチェック.
+
 3.本番で使うコードの確認.
 
 ```shell
@@ -31,7 +43,6 @@ flight.cのタイムアウト
 ゴール座標
 PIパラメーター
 偏角
-sealevel pressureの調整(sea level.outはGerlachの街で標高1204mで調整する)
 ```
 
 本番で使う全てのコードをコンパイルする.
