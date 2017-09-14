@@ -87,3 +87,8 @@ sudo date -s "02/08 14:11 2017"
 ```sudo systemctl enable rover.service```
 
 でenableにする.
+
+7. tmuxの確認
+```shell
+tmux detach
+```
